@@ -1,0 +1,42 @@
+welcome = "Welcome to the fictional Workshop Desk."
+max_days = 90
+
+[[services]]
+key = "onboarding"
+label = "Campaign onboarding"
+supported = true
+
+[[services]]
+key = "workshop"
+label = "Workshop signup"
+supported = true
+
+[[services]]
+key = "other"
+label = "Something else"
+supported = false
+
+[[timing]]
+key = "soon"
+label = "Within 30 days"
+days = 30
+
+[[timing]]
+key = "later"
+label = "After 90 days"
+days = 120
+
+[[timing]]
+key = "unknown"
+label = "No date yet"
+days = 0
+
+[[readiness]]
+key = "defined"
+label = "Offer is defined"
+defined = true
+
+[[readiness]]
+key = "exploring"
+label = "Still exploring"
+defined = false

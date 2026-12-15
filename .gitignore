@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.secret
+*.token
+*.sqlite*
+*.db
+*.db-*
+data/
+secrets/
+config/local.toml
